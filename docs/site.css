@@ -1,0 +1,26 @@
+:root{--grass:#3da866;--deep:#21614a;--navy:#1b2350;--tar:#5d6690;--line:#ffcf24;--paper:#fffdf4}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.8 "Hiragino Sans","Yu Gothic UI","Segoe UI",sans-serif;color:var(--navy);background:var(--grass) repeating-linear-gradient(0deg,#0000 0 78px,#2f945840 78px 80px)}
+.strip{background:var(--tar);border-bottom:6px solid #8d95b8;position:relative;padding:14px 0 34px}
+.strip:after{content:"";position:absolute;left:0;right:0;bottom:14px;height:5px;background:repeating-linear-gradient(90deg,#fff 0 34px,#0000 34px 64px)}
+.top{max-width:960px;margin:auto;padding:0 20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.top a{color:#fff;text-decoration:none;font-weight:700;padding:6px 0;border-bottom:3px solid #0000}
+.top a.on,.top a:hover{border-color:var(--line)}
+.top .name{display:flex;align-items:center;gap:10px;font-size:20px;margin-right:auto}
+.top .name img{width:42px;height:42px;border-radius:10px}
+main{max-width:960px;margin:auto;padding:36px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr 290px;gap:36px;align-items:center}
+.hero h1{font-size:clamp(34px,7vw,60px);line-height:1.15;color:#fff;text-shadow:0 4px 0 var(--navy)}
+.hero p{font-size:19px;color:#fff;font-weight:600;margin:16px 0;background:var(--deep);padding:14px 18px;border-left:6px solid var(--line)}
+.shot{width:100%;display:block;border-radius:26px;border:6px solid var(--navy)}
+.route{margin-top:44px;border-left:6px solid var(--line);padding-left:30px}
+.stop{position:relative;background:var(--paper);padding:18px 22px;margin-bottom:20px;border-radius:6px}
+.stop:before{content:"";position:absolute;left:-42px;top:24px;width:18px;height:18px;border-radius:50%;background:var(--line);border:3px solid var(--navy)}
+.stop h2{font-size:20px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,290px));gap:24px;margin-top:30px}
+.sheet{background:var(--paper);padding:26px clamp(18px,5vw,46px) 40px;border-top:10px solid var(--line);max-width:800px}
+.sheet h1{font-size:28px}.sheet h2{font-size:18px;margin:28px 0 4px;padding-left:12px;border-left:5px solid var(--grass)}
+.sheet a{color:#1d5fb8}.day{color:#59608a}
+.go{display:inline-block;margin-top:12px;background:var(--navy);color:#fff!important;font-weight:700;text-decoration:none;padding:10px 22px;border-radius:6px}
+footer{text-align:center;color:#fff;padding:0 20px 34px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero .shot{max-width:290px;margin:auto}.route{padding-left:22px}.stop:before{left:-34px}}
